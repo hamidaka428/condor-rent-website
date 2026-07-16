@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+
+<html lang="bg">
+<head>
+<!-- Basic -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<!-- Mobile Metas -->
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="images/1036573-200.png" rel="apple-touch-icon"/>
+<meta content="#0d6efd" name="theme-color"/>
+<!-- Site Metas -->
+<meta content="строителна техника под наем, кофраж под наем, скеле под наем, Кондор Рент, Варна" name="keywords"/>
+<meta content="Строителна техника, кофраж и скеле под наем във Варна. Бърза реакция, поддържано оборудване и коректни условия. Обади се за цена и наличности." name="description"/>
+<link href="https://condor-bg.net/" rel="canonical"/>
+<meta content="Строителна техника под наем | Кондор Рент" property="og:title"/>
+<meta content="Строителна техника, кофраж и скеле под наем. Бърза реакция, поддържано оборудване и коректни условия. Обади се за цена и наличности." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://condor-bg.net/" property="og:url"/>
+<meta content="https://condor-bg.net/images/1036573-200.png" property="og:image"/>
+<meta content="bg_BG" property="og:locale"/>
+<meta content="Кондор Рент" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Строителна техника и кофраж под наем във Варна | Кондор Рент" name="twitter:title"/>
+<meta content="Строителна техника, кофраж и скеле под наем. Бърза реакция, поддържано оборудване и коректни условия. Обади се за цена и наличности." name="twitter:description"/>
+<meta content="Кондор Рент ЕООД" name="author"/>
+<title>Строителна техника и кофраж под наем във Варна | Кондор Рент</title>
+<!-- slider stylesheet -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" type="text/css"/>
+<!-- bootstrap core css -->
+<link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
+<!-- font awesome style -->
+<link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+<!-- Custom styles for this template -->
+<link href="css/style.css?v=20260225" rel="stylesheet"/>
+<!-- responsive style -->
+<link href="css/responsive.css?v=20260225" rel="stylesheet"/>
+<style>
+    /* ===== PARTNERS LOGOS (DESKTOP) ===== */
+    .logos {
+      padding: 60px 0;
+      background: #e9f0fa;
+    }
+    .logos-slide {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+    .logo-item {
+      width: 300px;
+      height: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .logo-item a {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .logo-item img {
+      max-width: 92%;
+      max-height: 92%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* ===== MOBILE (2 колони) ===== */
+    @media (max-width: 576px) {
+      .logos { padding: 28px 0; }
+      .logos-slide {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        padding: 0 12px;
+      }
+      .logo-item {
+        width: 100%;
+        height: 96px;
+        border-radius: 14px;
+        background: #ffffff;
+        border: 1px solid rgba(10, 15, 67, .10);
+        box-shadow: 0 10px 24px rgba(0,0,0,.07);
+      }
+      .logo-item img { max-width: 100%; max-height: 100%; }
+    }
+
+    /* =========================
+       CONTACT – ONE CARD DESIGN
+       ========================= */
+    .contact-card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.08);
+      padding: 40px;
+    }
+
+    .contact_section .row { align-items: start; }
+
+    .contact_section form {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact_section input {
+      border-radius: 10px;
+    }
+
+    /* ✅ FIX: textarea вместо input.message-box */
+    /* textarea да изглежда като input-ите */
+.contact_section textarea.message-box{
+  width: 100%;
+  display: block;
+  box-sizing: border-box;
+
+  /* важното: padding отляво/отгоре */
+  padding: 14px 18px;   /* top/bottom 14, left/right 18 */
+
+  border-radius: 12px;
+  border: 1px solid rgba(10,15,67,.15);
+  box-shadow: none;
+
+  height: 140px;
+  resize: vertical;     /* по желание */
+}
+
+    .contact_section form .d-flex { margin-top: auto; }
+
+    .contact_section .map_container {
+      height: 320px;
+      max-height: 320px;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .contact_section iframe {
+      width: 100% !important;
+      height: 100% !important;
+      max-height: 320px;
+      border: 0;
+    }
+
+    @media (max-width: 768px) {
+      .contact-card { padding: 22px; }
+      .contact_section .row { row-gap: 20px; }
+      .contact_section .map_container { height: 280px; max-height: 280px; }
+      .contact_section iframe { max-height: 280px; }
+      .contact_section button { width: 100%; }
+    }
+
+    /* =========================
+       PARTNERS – modern cards
+       ========================= */
+    .partners_section {
+      background: var(--color-section-blue);
+      padding: 80px 0;
+    }
+    .partners_title {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 45px;
+      letter-spacing: .5px;
+    }
+    .partners_grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+      align-items: stretch;
+    }
+    .partner_card {
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.06);
+      border-radius: 18px;
+      box-shadow: 0 8px 18px rgba(0,0,0,.10);
+      height: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      transition: transform .15s ease, box-shadow .15s ease;
+      text-decoration: none;
+    }
+    .partner_card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 30px rgba(0,0,0,.18);
+    }
+    .partner_card--static {
+      cursor: default;
+      pointer-events: none;
+    }
+    .partner_card--static:hover {
+      transform: none;
+      box-shadow: 0 8px 18px rgba(0,0,0,.10);
+    }
+    .partner_card img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    @media (max-width: 992px) {
+      .partners_grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 576px) {
+      .partner_card {
+        height: 120px;
+        padding: 12px;
+        border-radius: 16px;
+        box-shadow: 0 8px 18px rgba(0,0,0,.12);
+      }
+      .partner_card img {
+        max-width: 100%;
+        max-height: 80px;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+      .partners_title {
+        font-size: 22px;
+        margin-bottom: 16px;
+      }
+    }
+  </style>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "КОНДОР РЕНТ",
+    "alternateName": "Кондор Рент ЕООД",
+    "description": "Строителна техника, кофраж и скеле под наем във Варна. Бърза реакция, поддържано оборудване и коректни условия.",
+    "url": "https://condor-bg.net/",
+    "telephone": "+359884478967",
+    "email": "condor_@abv.bg",
+    "image": "https://condor-bg.net/images/1036573-200.png",
+    "logo": "https://condor-bg.net/images/logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Цариброд 54",
+      "addressLocality": "Варна",
+      "postalCode": "9000",
+      "addressCountry": "BG"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 43.19981,
+      "longitude": 27.90997
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Варна" },
+      { "@type": "AdministrativeArea", "name": "Варненска област" },
+      { "@type": "AdministrativeArea", "name": "Североизточна България" }
+    ],
+    "priceRange": "$$",
+    "sameAs": []
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Кондор Рент",
+    "url": "https://condor-bg.net/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://condor-bg.net/contact.html",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+<div class="hero_area">
+<!-- header section strats -->
+<header class="header_section">
+<div class="header_top">
+<div class="container-fluid">
+<div class="contact_nav">
+<!-- ✅ FIX: валиден tel линк -->
+<a href="tel:+359884478967">
+<i aria-hidden="true" class="fa fa-phone"></i>
+<span>+359 884 / 478 967</span>
+</a>
+</div>
+<div class="contact_nav1">
+<a href="mailto:condor_@abv.bg">
+<i aria-hidden="true" class="fa fa-envelope"></i>
+<span>condor_@abv.bg</span>
+</a>
+</div>
+</div>
+</div>
+<div class="header_bottom">
+<div class="container-fluid">
+<nav class="navbar navbar-expand-lg custom_nav-container">
+<a class="navbar-brand" href="index.html">
+<span>Кондор Рент</span>
+<img alt="Кондор Рент Лого" src="images/logo.png"/>
+</a>
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+<span class=""></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+<ul class="navbar-nav">
+<li class="active nav-item">
+<a class="nav-link" href="index.html">Начало <span class="sr-only">(current)</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="service.html">Услуги</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Контакти</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="recommendations.html">Препоръки</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="about.html">За нас</a>
+</li>
+</ul><div class="nav_actions"><a class="nav-cta" href="tel:+359884478967">Обади се</a></div>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<!-- end header section -->
+<!-- slider section -->
+<section class="slider_section">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-6">
+<div class="detail-box">
+<h1>Строителна техника под наем във Варна</h1>
+<p>
+                Търговско дружество "КОНДОР РЕНТ" ЕООД притежава дългогодишен опит в строителството на жилищни сгради.
+                Тази практика позволи на екипа ни да осъществи една добра организация и управление на търговската дейност
+                по отдаване под наем на строителна техника.
+              </p>
+<a href="about.html">Научи повече</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="img-box">
+<img alt="Строителна техника под наем – Кондор Рент Варна" src="images/d0ca8109-1fff-4634-94e3-e9b3e60b621a.png"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- end slider section -->
+</div>
+<!-- professional section -->
+<section class="professional_section layout_padding">
+<div class="container">
+<div class="row">
+<div class="col-md-6">
+<div class="img-box">
+<img alt="Препоръки от клиенти – Кондор Рент" src="images/professional-img.png"/>
+</div>
+</div>
+<div class="col-md-6">
+<div class="detail-box">
+<h2>Препоръки</h2>
+<p>Можете да прочете нашите препоръки за работа с нашите продукти.</p>
+<a href="recommendations.html">Повече информация</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- end professional section -->
+<!-- service section -->
+<section class="service_section layout_padding">
+<div class="container">
+<div class="heading_container heading_center">
+<h2>Нашите услуги</h2>
+<p>Предлагаме скеле, кофраж и бетонобъркачки под наем във Варна – бърза реакция, поддръжка и коректни условия.</p>
+</div>
+<div class="row">
+<div class="col-sm-6 col-md-4 mx-auto">
+<a class="service-card-link" href="scaffolding.html">
+<div class="box">
+<div class="img-box"><img alt="Скеле под наем" src="images/1036573-200.png"/></div>
+<div class="detail-box"><h5>Скеле</h5></div>
+</div>
+</a>
+</div>
+<div class="col-sm-6 col-md-4 mx-auto">
+<a class="service-card-link" href="formwork.html">
+<div class="box">
+<div class="img-box"><img alt="Кофраж под наем" src="images/202101282325528775.png"/></div>
+<div class="detail-box"><h5>Кофраж</h5></div>
+</div>
+</a>
+</div>
+<div class="col-sm-6 col-md-4 mx-auto">
+<a class="service-card-link" href="concretemixer.html">
+<div class="box">
+<div class="img-box"><img alt="Бетонобъркачка под наем" src="images/3963982.png"/></div>
+<div class="detail-box"><h5>Бетонобъркачка</h5></div>
+</div>
+</a>
+</div>
+</div>
+<div class="btn-box">
+<a href="service.html">Вижте повече</a>
+</div>
+</div>
+</section>
+<!-- end service section -->
+<br/><br/><br/>
+<!-- client section -->
+<section class="client_section">
+<div class="container">
+<div class="heading_container heading_center">
+<h2>Какво мислят нашите клиенти за нас</h2>
+</div>
+<div class="carousel-wrap layout_padding2-top">
+<div class="owl-carousel">
+<div class="item">
+<div class="box">
+<div class="client_id">
+<div class="img-box"><img alt="Клиент Иван Иванов" src="images/client-1.jpg"/></div>
+<div class="client_detail">
+<div class="client_info">
+<h6>Иван Иванов</h6>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+</div>
+<i aria-hidden="true" class="fa fa-quote-left"></i>
+</div>
+</div>
+<div class="client_text">
+<p>Най-добрата фирма за наемане на строителни материали. Изключително добър и компетентен състав.</p>
+</div>
+</div>
+</div>
+<div class="item">
+<div class="box">
+<div class="client_id">
+<div class="img-box"><img alt="Клиент Георги Петров" src="images/client-2.jpg"/></div>
+<div class="client_detail">
+<div class="client_info">
+<h6>Георги Петров</h6>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+</div>
+<i aria-hidden="true" class="fa fa-quote-left"></i>
+</div>
+</div>
+<div class="client_text">
+<p>Много съм доволен. Отношението им с клиенти е брилянтно. Препоръчвам!</p>
+</div>
+</div>
+</div>
+<div class="item">
+<div class="box">
+<div class="client_id">
+<div class="img-box"><img alt="Клиент Стефан Варадинов" src="images/client-3.jpg"/></div>
+<div class="client_detail">
+<div class="client_info">
+<h6>Стефан Варадинов</h6>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+</div>
+<i aria-hidden="true" class="fa fa-quote-left"></i>
+</div>
+</div>
+<div class="client_text">
+<p>Професионализъм, коректност и висококачествени продукти. Препоръчвам!!!</p>
+</div>
+</div>
+</div>
+<div class="item">
+<div class="box">
+<div class="client_id">
+<div class="img-box"><img alt="Клиент Деян Веселинов" src="images/client-4.jpg"/></div>
+<div class="client_detail">
+<div class="client_info">
+<h6>Деян Веселинов</h6>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+<i aria-hidden="true" class="fa fa-star"></i>
+</div>
+<i aria-hidden="true" class="fa fa-quote-left"></i>
+</div>
+</div>
+<div class="client_text">
+<p>Едни от най-евтините цени на пазара и винаги продуктите им са в добро състояние.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<br/><br/><br/>
+<section class="partners_section">
+<div class="container">
+<h2 class="partners_title">ПАРТНЬОРИ:</h2>
+<div class="partners_grid">
+<span class="partner_card partner_card--static" aria-label="Партньор Бай Майстор"><img alt="Бай Майстор" src="images/bashmaistor.png"/></span>
+<span class="partner_card partner_card--static" aria-label="Партньор Храмар"><img alt="Храмар" src="images/hramar.png"/></span>
+<span class="partner_card partner_card--static" aria-label="Партньор Welde"><img alt="Welde" src="images/welde-wood-company-logo.png"/></span>
+<a aria-label="SEV Метални изделия" class="partner_card" href="https://www.facebook.com/sevmetal1999?locale=bg_BG"><img alt="SEV Метални изделия" src="images/SEV - Метални изделия.png"/></a>
+</div>
+</div>
+</section>
+<!-- contact section -->
+<section class="contact_section layout_padding">
+<div class="container">
+<div class="contact-card">
+<div class="heading_container">
+<h2>Свържи се с нас</h2>
+</div>
+<div class="row">
+<div class="col-md-6">
+<!-- ✅ FIX: работеща форма -->
+<form action="send.php" method="POST">
+<div>
+<input name="name" placeholder="Име" required="" type="text"/>
+</div>
+<div>
+<input name="phone" placeholder="Телефонен номер" required="" type="tel" inputmode="tel" autocomplete="tel"/>
+</div>
+<div>
+<input name="email" placeholder="Имейл (по желание)" type="email"/>
+</div>
+<div>
+<textarea class="message-box" name="message" placeholder="Съобщение" required=""></textarea>
+</div>
+<div class="d-flex">
+<button type="submit">ИЗПРАТИ</button>
+</div>
+</form>
+</div>
+<div class="col-md-6">
+<div class="map_container">
+<div class="map">
+<iframe allowfullscreen="" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d23267.69153351331!2d27.90997!3d43.19981000000001!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a453f24871b159%3A0x25ea19530ef1be13!2z0JrQntCd0JTQntCg!5e0!3m2!1sbg!2sbg!4v1721563523669!5m2!1sbg!2sbg" style="border:0;" width="600">
+</iframe>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- end contact section -->
+<!-- info section -->
+<section class="info_section">
+<div class="container">
+<h4>Свържете се с нас</h4>
+<div class="row">
+<div class="col-lg-10 mx-auto">
+<div class="info_items">
+<div class="row">
+<div class="col-md-4">
+<a href="https://maps.app.goo.gl/brm7LCJr96PJoXr49">
+<div class="item">
+<div class="img-box"><i aria-hidden="true" class="fa fa-map-marker"></i></div>
+<p>Адрес</p>
+</div>
+</a>
+</div>
+<div class="col-md-4">
+<!-- ✅ FIX: валиден tel линк -->
+<a href="tel:+359884478967">
+<div class="item">
+<div class="img-box"><i aria-hidden="true" class="fa fa-phone"></i></div>
+<p>+359 884 478 967</p>
+</div>
+</a>
+</div>
+<div class="col-md-4">
+<a href="mailto:condor_@abv.bg">
+<div class="item">
+<div class="img-box"><i aria-hidden="true" class="fa fa-envelope"></i></div>
+<p>condor_@abv.bg</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- end info_section -->
+<!-- footer section -->
+<footer class="footer_section">
+<div class="container">
+<p>© <span id="displayDateYear"></span> Всички права са запазени</p>
+</div>
+</footer>
+<!-- footer section -->
+<script src="js/jquery-3.4.1.min.js"></script>
+<script src="js/bootstrap.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="js/custom.js"></script>
+</body>
+</html>

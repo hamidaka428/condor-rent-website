@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://condor-bg.net/sitemap.xml

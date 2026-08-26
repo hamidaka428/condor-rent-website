@@ -1,297 +1,342 @@
 <!DOCTYPE html>
-
 <html lang="bg">
 <head>
-<!-- Basic -->
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<!-- Mobile Metas -->
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
-<link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="images/1036573-200.png" rel="apple-touch-icon"/>
-<meta content="#0d6efd" name="theme-color"/>
-<!-- Site Metas -->
-<meta content="строителна техника под наем, кофраж под наем, скеле под наем, Кондор Рент, Варна" name="keywords"/>
-<meta content="Кондор Рент – Варна. Наем на строителна техника, кофраж и скеле с фокус върху коректност, поддръжка и бърза реакция." name="description"/>
-<link href="https://condor-bg.net/about.html" rel="canonical"/>
-<meta content="За нас | Кондор Рент" property="og:title">
-<meta content="Кондор Рент – фирма за отдаване под наем на строителна техника и оборудване. Опит, коректност и бърза реакция." property="og:description"/>
-<meta content="website" property="og:type"/>
-<meta content="https://condor-bg.net/about.html" property="og:url"/>
-<meta content="https://condor-bg.net/images/1036573-200.png" property="og:image"/>
-<meta content="bg_BG" property="og:locale"/>
-<meta content="Кондор Рент" property="og:site_name"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Кондор Рент ЕООД" name="author"/>
-<title>За нас | Кондор Рент – Варна</title>
-<!-- slider stylesheet -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" type="text/css"/>
-<!-- bootstrap core css -->
-<link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
-<!-- font awesome style -->
-<link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
-<!-- Custom styles for this template -->
-<link href="css/style.css?v=20260225" rel="stylesheet"/>
-<!-- responsive style -->
-<link href="css/responsive.css?v=20260225" rel="stylesheet"/>
-<style>
+  <!-- Basic -->
+  <meta charset="utf-8"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <!-- Mobile Metas -->
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 
-/* ===== MODERN ABOUT SECTION (фон като recommendations – градиентът се вижда) ===== */
-.about_section{
-  background: transparent;
-}
+  <link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="images/1036573-200.png" rel="apple-touch-icon"/>
+  <meta content="#0369c4" name="theme-color"/>
 
-.about_section .row{
-  align-items: center;
-  row-gap: 22px;
-}
+  <!-- SEO Site Metas -->
+  <title>За нас | Кондор Рент – Отдаване на строителна техника под наем във Варна</title>
+  <meta name="title" content="За нас | Кондор Рент – Отдаване на строителна техника под наем във Варна"/>
+  <meta name="description" content="Научете повече за Кондор Рент – водещ партньор в отдаването на фасадни скелета, кофраж и строителна техника под наем във Варна с над 15 години строителен опит."/>
+  <meta name="keywords" content="Кондор Рент, за нас, строителна техника под наем Варна, кофраж под наем Варна, скеле под наем Варна, строителна фирма Варна"/>
+  <meta name="author" content="Кондор Рент ЕООД"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <link rel="canonical" href="https://condor-bg.net/about.html"/>
 
-/* правим секцията да изглежда като “card” */
-.about_section .container{
-  width: min(100% - 24px, 1100px);
-}
+  <!-- Open Graph -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://condor-bg.net/about.html"/>
+  <meta property="og:title" content="За нас | Кондор Рент – Варна"/>
+  <meta property="og:description" content="Кондор Рент – дългогодишен опит в строителството и наема на качествена техника, кофраж и скеле във Варна."/>
+  <meta property="og:image" content="https://condor-bg.net/images/1036573-200.png"/>
+  <meta property="og:locale" content="bg_BG"/>
+  <meta property="og:site_name" content="Кондор Рент"/>
 
-.about_section .container > .row{
-  background: #fff;
-  border-radius: 18px;
-  padding: 26px;
-  box-shadow: 0 18px 50px rgba(0,0,0,.10);
-  border: 1px solid rgba(10,15,67,.08);
-}
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="За нас | Кондор Рент – Варна"/>
+  <meta name="twitter:description" content="Опит, коректност и сигурност в наема на строителна техника и скеле във Варна."/>
+  <meta name="twitter:image" content="https://condor-bg.net/images/1036573-200.png"/>
 
-/* типография */
-.about_section .detail-box h2{
-  font-weight: 900;
-  letter-spacing: .3px;
-  text-transform: uppercase;
-  color: #0a0f43;
-  margin-bottom: 12px;
-}
-
-.about_section .detail-box p{
-  font-size: 16px;
-  line-height: 1.75;
-  color: #222;
-  margin: 0;
-  max-width: 60ch;
-}
-
-/* снимката да е “чиста” и да не се реже */
-.about_section .img-box{
-  display:flex;
-  justify-content:center;
-  align-items:center;
-}
-
-.about_section .img-box img{
-  width: 100%;
-  max-width: 520px;
-  height: auto;
-  object-fit: contain;
-  filter: drop-shadow(0 18px 35px rgba(0,0,0,.18));
-}
-
-/* ===== MOBILE ===== */
-@media (max-width: 768px){
-  .about_section .container > .row{
-    padding: 18px;
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Начало", "item": "https://condor-bg.net/" },
+      { "@type": "ListItem", "position": 2, "name": "За нас", "item": "https://condor-bg.net/about.html" }
+    ]
   }
+  </script>
 
-  .about_section .detail-box{
-    text-align: center;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "За нас – Кондор Рент",
+    "description": "История, ценности и услуги на фирма Кондор Рент – лидер в отдаването под наем на строителна техника във Варна.",
+    "url": "https://condor-bg.net/about.html",
+    "mainEntity": {
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Кондор Рент",
+      "telephone": "+359884478967",
+      "email": "condor_@abv.bg",
+      "url": "https://condor-bg.net/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Цариброд 54",
+        "addressLocality": "Варна",
+        "postalCode": "9000",
+        "addressCountry": "BG"
+      }
+    }
   }
+  </script>
 
-  .about_section .detail-box p{
-    margin: 0 auto;
-    font-size: 15px;
-  }
+  <!-- CSS -->
+  <link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
+  <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+  <link href="css/style.css?v=20260309" rel="stylesheet"/>
+  <link href="css/responsive.css?v=20260309" rel="stylesheet"/>
 
-  .about_section .img-box img{
-    max-width: 340px;
-  }
-}
+  <style>
+    .about_hero_card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      margin-bottom: 40px;
+    }
 
-/* по-компактно на много малки телефони */
-@media (max-width: 420px){
-  .about_section .detail-box h2{
-    font-size: 22px;
-  }
-}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "КОНДОР РЕНТ",
-  "url": "https://condor-bg.net/",
-  "telephone": "+359884478967",
-  "image": "https://condor-bg.net/images/1036573-200.png",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Цариброд 54",
-    "addressLocality": "Варна",
-    "postalCode": "9000",
-    "addressCountry": "BG"
-  },
-  "areaServed": [
-    "Варна",
-    "Варненска област",
-    "Североизточна България"
-  ],
-  "priceRange": "$$"
-}
-</script>
+    .about_hero_card h2 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: #0a0f43;
+      margin-bottom: 20px;
+    }
+
+    .about_hero_card p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #334155;
+      margin-bottom: 16px;
+    }
+
+    .value_badge_list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .value_badge_item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(3, 105, 196, 0.08);
+      color: var(--color-primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
+
 <body class="body-bg-inner">
-<div class="hero_area">
-<!-- header section strats -->
-<header class="header_section">
-<div class="header_top">
-<div class="container-fluid">
-<div class="contact_nav">
-<a href="tel:+359884478967">
-<i aria-hidden="true" class="fa fa-phone"></i>
-<span>
-                 +359 884 / 478 967
-              </span>
-</a>
-</div>
-<div class="contact_nav1">
-<a href="mailto:condor_@abv.bg">
-<i aria-hidden="true" class="fa fa-envelope"></i>
-<span>
-                condor_@abv.bg
-              </span>
-</a>
-</div>
-</div>
-</div>
-<div class="header_bottom">
-<div class="container-fluid">
-<nav class="navbar navbar-expand-lg custom_nav-container">
-<a class="navbar-brand" href="index.html">
-<span>
-                Кондор Рент
-              </span>
-<img alt="Кондор Рент Лого" src="images/logo.png"/></a>
-<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
-<span class=""> </span>
-</button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent">
-<ul class="navbar-nav">
-<li class="nav-item">
-<a class="nav-link" href="index.html">Начало </a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="service.html">Услуги</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="contact.html">Контакти</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="recommendations.html"> Препоръки</a>
-</li>
-<li class="active nav-item">
-<a class="nav-link active" href="about.html"> За нас<span class="sr-only">(current)</span></a>
-</li>
-</ul><div class="nav_actions"><a class="nav-cta" href="tel:+359884478967">Обади се</a></div>
-</div>
-</nav>
-</div>
-</div>
-</header>
-<!-- end header section -->
-</div>
-<!-- about section -->
-<section class="about_section layout_padding">
-<div class="container">
-<div class="row">
-<div class="col-lg-5 col-md-6">
-<div class="detail-box">
-<h2>
-              За нас
-            </h2>
-<p>
-              Търговско дружество <b>„КОНДОР РЕНТ“ ЕООД</b> притежава дългогодишен опит в строителството на жилищни сгради. Тази практика позволи на екипа ни да осъществи една добра организация и управление на търговската дейност по отдаване под наем на строителна техника. Ние знаем, че много юридически и физически лица предприемат строителни дейности и ремонти, които не са тяхно типично занятие. Тъй като те не разполагат с обичайните строителни съоръжения и машини, нашата цел е да подпомогнем това тяхно начинание. Затова им предлагаме да не извършват излишни инвестиции, които ще са им по-необходими за самото строителство или ремонти, както и за тяхната основна дейност, а да наемат най-необходимото и най-типичното за строителството и то да е съобразено със съвременните технологични изисквания.
-            </p>
-</div>
-</div>
-<br/>
-<div class="col-lg-7 col-md-6">
-<div class="img-box">
-<img alt="30%" src="images/businessman-pointing-upper-left-corner-advertisement-showing-copy-space-free-png.png"/>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- end about section -->
-<!-- info section -->
-<section class="info_section">
-<div class="container">
-<h4>
-      Свържете се с нас
-    </h4>
-<div class="row">
-<div class="col-lg-10 mx-auto">
-<div class="info_items">
-<div class="row">
-<div class="col-md-4">
-<a href="https://maps.app.goo.gl/brm7LCJr96PJoXr49">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-map-marker"></i>
-</div>
-<p>
-                    Адрес
-                  </p>
-</div>
-</a>
-</div>
-<div class="col-md-4">
-<a href="tel:+359884478967">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-phone"></i>
-</div>
-<p>
-                    +359 884 / 478 967
-                  </p>
-</div>
-</a>
-</div>
-<div class="col-md-4">
-<a href="mailto:condor_@abv.bg">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-envelope"></i>
-</div>
-<p>
-                    condor_@abv.bg
-                  </p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- end info_section -->
-<!-- footer section -->
-<footer class="footer_section">
-<div class="container">
-<p>
-      © <span id="displayDateYear"></span> Всички права са запазени
-    </p>
-</div>
-</footer>
-<!-- footer section -->
-<script src="js/jquery-3.4.1.min.js"></script>
-<script src="js/bootstrap.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
-</script>
-<script src="js/custom.js"></script>
+  <!-- Header -->
+  <header class="header_section">
+    <div class="header_top">
+      <div class="container-fluid">
+        <div class="contact_nav">
+          <a href="tel:+359884478967" title="Директно обаждане">
+            <i aria-hidden="true" class="fa fa-phone"></i>
+            <span>+359 884 478 967</span>
+          </a>
+        </div>
+        <div class="contact_nav1">
+          <a href="mailto:condor_@abv.bg" title="Изпрати имейл">
+            <i aria-hidden="true" class="fa fa-envelope"></i>
+            <span>condor_@abv.bg</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header_bottom">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="index.html">
+            <img alt="Кондор Рент Лого" src="images/logo.png" width="84" height="84"/>
+            <span>Кондор Рент</span>
+          </a>
+          <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Превключване на менюто" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+            <span class="navbar-toggler-icon"><i class="fa fa-bars" style="color:#0f172a;font-size:24px;"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="service.html">Услуги</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Контакти</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="recommendations.html">Препоръки</a>
+              </li>
+              <li class="active nav-item">
+                <a class="nav-link" href="about.html">За нас <span class="sr-only">(текуща страница)</span></a>
+              </li>
+            </ul>
+            <div class="nav_actions">
+              <a class="nav-cta" href="tel:+359884478967">
+                <i class="fa fa-phone" aria-hidden="true"></i> Обади се
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumbs -->
+    <div class="container">
+      <nav class="site_breadcrumbs" aria-label="Трохи за навигация">
+        <ul class="breadcrumbs_list">
+          <li><a href="index.html">Начало</a> <i class="fa fa-angle-right" aria-hidden="true"></i></li>
+          <li class="current" aria-current="page">За нас</li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Page Content -->
+    <section class="py-5">
+      <div class="container">
+        
+        <!-- Story Card -->
+        <div class="about_hero_card">
+          <div class="row align-items-center">
+            <div class="col-lg-7">
+              <h2>Вашият надежден партньор на строителната площадка</h2>
+              <p>Търговско дружество <strong>„КОНДОР РЕНТ“ ЕООД</strong> притежава дългогодишен практически опит в жилищното, общественото и инфраструктурното строителство. Този солиден опит позволи на екипа ни да изгради оптимална организация за отдаване под наем на висококачествена строителна техника, кофражи и скелета.</p>
+              <p>Ние знаем, че много строителни фирми, бригади, инвеститори и физически лица предприемат мащабни проекти или ремонти, при които закупуването на скъпоструващо оборудване е икономически неоправдано. Нашата мисия е да ви спестим излишни капиталови разходи, като ви осигурим най-подходящата, сертифицирана и отлично поддържана строителна техника с моментална наличност.</p>
+              
+              <div class="value_badge_list">
+                <span class="value_badge_item"><i class="fa fa-check-circle" aria-hidden="true"></i> 15+ Години опит</span>
+                <span class="value_badge_item"><i class="fa fa-check-circle" aria-hidden="true"></i> Собствен автопарк</span>
+                <span class="value_badge_item"><i class="fa fa-check-circle" aria-hidden="true"></i> Сертифицирано оборудване</span>
+                <span class="value_badge_item"><i class="fa fa-check-circle" aria-hidden="true"></i> Индивидуален подход</span>
+              </div>
+            </div>
+            
+            <div class="col-lg-5 text-center mt-4 mt-lg-0">
+              <img src="images/businessman-pointing-upper-left-corner-advertisement-showing-copy-space-free-png.png" alt="Кондор Рент – Експерт в строителното оборудване" class="img-fluid" style="max-height: 380px; filter: drop-shadow(0 16px 30px rgba(0,0,0,0.12));"/>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Stats Strip -->
+        <div class="trust_stats_strip mb-5">
+          <div class="stat_item">
+            <span class="stat_number">15+</span>
+            <span class="stat_label">Години доказан опит в строителството</span>
+          </div>
+          <div class="stat_item">
+            <span class="stat_number">1000+</span>
+            <span class="stat_label">Успешно обслужени обекта във Варна</span>
+          </div>
+          <div class="stat_item">
+            <span class="stat_number">100%</span>
+            <span class="stat_label">Проверено и обезопасено оборудване</span>
+          </div>
+          <div class="stat_item">
+            <span class="stat_number">24ч</span>
+            <span class="stat_label">Бърза доставка и реакция при заявка</span>
+          </div>
+        </div>
+
+        <!-- Values Section -->
+        <div class="why_us_section mb-5" style="border-radius: 20px;">
+          <div class="heading_container heading_center mb-5">
+            <h2>Нашите основни ценности</h2>
+            <p>Принципите, които ни правят предпочитан партньор за стотици строители във Варненска област.</p>
+          </div>
+
+          <div class="why_us_grid">
+            <div class="why_us_card">
+              <div class="icon_wrapper"><i class="fa fa-handshake-o" aria-hidden="true"></i></div>
+              <h3>Коректност и прозрачност</h3>
+              <p>Ясни договорни условия, точно спазване на сроковете и безкомпромисна лоялност към всеки клиент.</p>
+            </div>
+            <div class="why_us_card">
+              <div class="icon_wrapper"><i class="fa fa-wrench" aria-hidden="true"></i></div>
+              <h3>Безупречна поддръжка</h3>
+              <p>Всяка подпора, жабка, платно и машина се почиства, инспектира и тества преди експедиция.</p>
+            </div>
+            <div class="why_us_card">
+              <div class="icon_wrapper"><i class="fa fa-clock-o" aria-hidden="true"></i></div>
+              <h3>Бързина и гъвкавост</h3>
+              <p>Разбираме колко са важни строителните графици и осигуряваме оборудването без забавяне.</p>
+            </div>
+            <div class="why_us_card">
+              <div class="icon_wrapper"><i class="fa fa-phone" aria-hidden="true"></i></div>
+              <h3>Постоянна връзка</h3>
+              <p>Нашият екип е на разположение всеки делничен ден за въпроси, допълнителни количества и логистика.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="footer_main">
+    <div class="container">
+      <div class="footer_grid">
+        <div class="footer_brand">
+          <h3>КОНДОР РЕНТ</h3>
+          <p>Отдаване под наем на качествено рамково и тръбно скеле, кофраж и строителна техника във Варна. Коректност и бързина при всяка поръчка.</p>
+          <a href="tel:+359884478967" class="btn_primary_cta py-2 px-3" style="font-size: 0.875rem;">
+            <i class="fa fa-phone" aria-hidden="true"></i> +359 884 478 967
+          </a>
+        </div>
+        <div class="footer_col">
+          <h4>Услуги</h4>
+          <ul class="footer_links">
+            <li><a href="scaffolding.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Рамково скеле</a></li>
+            <li><a href="scaffolding1.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Тръбно скеле</a></li>
+            <li><a href="formwork.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Кофраж под наем</a></li>
+            <li><a href="concretemixer.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Бетонобъркачки</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Навигация</h4>
+          <ul class="footer_links">
+            <li><a href="index.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Начало</a></li>
+            <li><a href="about.html"><i class="fa fa-angle-right" aria-hidden="true"></i> За нас</a></li>
+            <li><a href="recommendations.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Препоръки</a></li>
+            <li><a href="contact.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Контакти</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Контакти</h4>
+          <ul class="footer_contact_list">
+            <li><i class="fa fa-map-marker" aria-hidden="true"></i> <span>гр. Варна, ул. Цариброд 54</span></li>
+            <li><i class="fa fa-phone" aria-hidden="true"></i> <span><a href="tel:+359884478967">+359 884 478 967</a></span></li>
+            <li><i class="fa fa-envelope" aria-hidden="true"></i> <span><a href="mailto:condor_@abv.bg">condor_@abv.bg</a></span></li>
+            <li><i class="fa fa-clock-o" aria-hidden="true"></i> <span>Пон - Пет: 08:00 - 17:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom_strip">
+        <p>© <span id="displayDateYear"></span> КОНДОР РЕНТ ЕООД. Всички права са запазени.</p>
+        <p>Строителна техника и скеле под наем във Варна</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Desktop Floating Quick Call Widget -->
+  <a aria-label="Бързо обаждане до Кондор Рент" class="floating_quick_call" href="tel:+359884478967" title="Обади се сега">
+    <i aria-hidden="true" class="fa fa-phone"></i>
+    <span>+359 884 478 967</span>
+  </a>
+
+  <!-- Mobile CTA Bottom Bar -->
+  <div aria-label="Бързи контакти" class="mobile-cta">
+    <a aria-label="Обади се" class="cta-call" href="tel:+359884478967"><i aria-hidden="true" class="fa fa-phone cta-icon"></i> Обади се</a>
+    <a aria-label="Запитване" class="cta-msg" href="contact.html"><i aria-hidden="true" class="fa fa-envelope cta-icon"></i> Запитване</a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/custom.js?v=20260309"></script>
 </body>
 </html>

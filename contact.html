@@ -1,361 +1,415 @@
 <!DOCTYPE html>
-
 <html lang="bg">
 <head>
-<!-- Basic -->
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<!-- Mobile Metas -->
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
-<link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="images/1036573-200.png" rel="apple-touch-icon"/>
-<meta content="#0d6efd" name="theme-color"/>
-<!-- Site Metas -->
-<meta content="строителна техника под наем, кофраж под наем, скеле под наем, Кондор Рент, Варна" name="keywords"/>
-<meta content="Свържи се с Кондор Рент – Варна. Запитване за техника, кофраж и скеле под наем. Бърз отговор по телефон или имейл." name="description"/>
-<link href="https://condor-bg.net/contact.html" rel="canonical"/>
-<meta content="Контакти | Кондор Рент" property="og:title">
-<meta content="Свържете се с Кондор Рент за запитване, цена и наличности за строителна техника под наем. Телефон, имейл и форма за контакт." property="og:description"/>
-<meta content="website" property="og:type"/>
-<meta content="https://condor-bg.net/contact.html" property="og:url"/>
-<meta content="https://condor-bg.net/images/1036573-200.png" property="og:image"/>
-<meta content="bg_BG" property="og:locale"/>
-<meta content="Кондор Рент" property="og:site_name"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Кондор Рент ЕООД" name="author"/>
-<title>Контакти | Кондор Рент – Варна</title>
-<!-- slider stylesheet -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" type="text/css"/>
-<!-- bootstrap core css -->
-<link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
-<!-- font awesome style -->
-<link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
-<!-- Custom styles for this template -->
-<link href="css/style.css?v=20260225" rel="stylesheet"/>
-<!-- responsive style -->
-<link href="css/responsive.css?v=20260225" rel="stylesheet"/>
-<style>
-/* ===== MODERN CONTACT PAGE (фон като recommendations – градиентът се вижда) ===== */
-.contact_section{
-  background: transparent;
-}
+  <!-- Basic -->
+  <meta charset="utf-8"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <!-- Mobile Metas -->
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 
-/* правим контейнера да е по-широк и реда да изглежда като “card” */
-.contact_section .container{
-  width: min(100% - 24px, 1100px);
-}
+  <link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="images/1036573-200.png" rel="apple-touch-icon"/>
+  <meta content="#0369c4" name="theme-color"/>
 
-.contact_section .container > .row{
-  background: #fff;
-  border-radius: 18px;
-  padding: 26px;
-  box-shadow: 0 18px 50px rgba(0,0,0,.10);
-  border: 1px solid rgba(10,15,67,.08);
-  align-items: stretch;
-}
+  <!-- SEO Site Metas -->
+  <title>Контакти | Кондор Рент Варна – Телефон, адрес и локация</title>
+  <meta name="title" content="Контакти | Кондор Рент Варна – Телефон, адрес и локация"/>
+  <meta name="description" content="Свържете се с Кондор Рент – Варна на тел: +359 884 478 967 или на адрес ул. Цариброд 54. Бързо запитване и оферта за скеле, кофраж и техника под наем."/>
+  <meta name="keywords" content="Кондор Рент контакти, скеле под наем Варна телефон, кофраж под наем Варна адрес, строителна техника Варна контакти"/>
+  <meta name="author" content="Кондор Рент ЕООД"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <link rel="canonical" href="https://condor-bg.net/contact.html"/>
 
-/* заглавие */
-.contact_section .heading_container h2{
-  font-weight: 900;
-  letter-spacing: .2px;
-  text-transform: uppercase;
-  color: #0a0f43;
-}
+  <!-- Open Graph -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://condor-bg.net/contact.html"/>
+  <meta property="og:title" content="Контакти | Кондор Рент – Варна"/>
+  <meta property="og:description" content="Свържете се с нас за наличност, цени и заявки за строителна техника под наем във Варна."/>
+  <meta property="og:image" content="https://condor-bg.net/images/1036573-200.png"/>
+  <meta property="og:locale" content="bg_BG"/>
+  <meta property="og:site_name" content="Кондор Рент"/>
 
-/* input-и – по-модерни */
-.contact_section input,
-.contact_section textarea{
-  border-radius: 12px;
-  height: 52px;
-  padding-left: 18px;
-  box-shadow: none;
-  border: 1px solid rgba(10,15,67,.15);
-}
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Контакти | Кондор Рент – Варна"/>
+  <meta name="twitter:description" content="Свържете се с Кондор Рент на +359 884 478 967 за наем на строителна техника във Варна."/>
+  <meta name="twitter:image" content="https://condor-bg.net/images/1036573-200.png"/>
 
-.contact_section textarea{
-  width: 100%;
-  display: block;
-  box-sizing: border-box;
-  height: auto;           /* махаме 52px логиката за textarea */
-  padding-top: 14px;      /* да не стои текста залепен горе */
-}
-
-.contact_section input:focus{
-  outline: none;
-  border-color: rgba(3,85,204,.55);
-  box-shadow: 0 0 0 4px rgba(3,85,204,.12);
-}
-
-.contact_section input.message-box,
-.contact_section textarea.message-box{
-  height: 140px;
-  padding-top: 14px;
-}
-
-/* бутон */
-.contact_section button{
-  border-radius: 12px;
-  padding: 12px 28px;
-  font-weight: 800;
-  letter-spacing: .3px;
-  text-transform: uppercase;
-}
-
-/* карта – запълва целия квадрат (дясната колона), без празни полета */
-.contact_section .container > .row{
-  align-items: stretch;
-}
-
-.contact_section .col-md-6.d-flex{
-  display: flex !important;
-}
-
-.contact_section .map_container{
-  width: 100%;
-  height: 100%;
-  min-height: 320px;
-  max-height: 420px;
-  display: flex;
-  flex-direction: column;
-  padding: 0;
-  margin: 0;
-}
-
-.contact_section .map_container .map{
-  flex: 1;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid rgba(10,15,67,.10);
-  box-shadow: 0 14px 40px rgba(0,0,0,.08);
-}
-
-.contact_section .map_container iframe{
-  width: 100% !important;
-  height: 100% !important;
-  min-height: 100% !important;
-  border: 0 !important;
-  display: block;
-  margin: 0;
-  padding: 0;
-  vertical-align: top;
-}
-
-/* ===== MOBILE FIX ===== */
-@media (max-width: 768px){
-  .contact_section .container > .row{
-    padding: 18px;
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Начало", "item": "https://condor-bg.net/" },
+      { "@type": "ListItem", "position": 2, "name": "Контакти", "item": "https://condor-bg.net/contact.html" }
+    ]
   }
+  </script>
 
-  .contact_section .map_container {
-    min-height: 280px;
-    max-height: 320px;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Контакти – Кондор Рент",
+    "url": "https://condor-bg.net/contact.html",
+    "mainEntity": {
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Кондор Рент",
+      "telephone": "+359884478967",
+      "email": "condor_@abv.bg",
+      "url": "https://condor-bg.net/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Цариброд 54",
+        "addressLocality": "Варна",
+        "postalCode": "9000",
+        "addressCountry": "BG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.19981,
+        "longitude": 27.90997
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ]
+    }
   }
-  .contact_section .map_container iframe{
-    min-height: 280px !important;
-    max-height: 320px !important;
-  }
+  </script>
 
-  .contact_section .heading_container{
-    align-items: center;
-    text-align: center;
-  }
-}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "КОНДОР РЕНТ",
-  "url": "https://condor-bg.net/",
-  "telephone": "+359884478967",
-  "image": "https://condor-bg.net/images/1036573-200.png",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Цариброд 54",
-    "addressLocality": "Варна",
-    "postalCode": "9000",
-    "addressCountry": "BG"
-  },
-  "areaServed": [
-    "Варна",
-    "Варненска област",
-    "Североизточна България"
-  ],
-  "priceRange": "$$"
-}
-</script>
+  <!-- CSS -->
+  <link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
+  <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+  <link href="css/style.css?v=20260309" rel="stylesheet"/>
+  <link href="css/responsive.css?v=20260309" rel="stylesheet"/>
+
+  <style>
+    .contact_cards_row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 35px;
+    }
+
+    .contact_info_box {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .contact_info_box:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(3, 105, 196, 0.12);
+    }
+
+    .contact_info_box .icon_circle {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: rgba(3, 105, 196, 0.1);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin: 0 auto 14px;
+    }
+
+    .contact_info_box h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0a0f43;
+      margin-bottom: 6px;
+    }
+
+    .contact_info_box p, .contact_info_box a {
+      font-size: 0.95rem;
+      color: #334155;
+      margin: 0;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact_info_box a:hover {
+      color: var(--color-primary);
+    }
+
+    .contact_main_card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .contact_form_wrap input,
+    .contact_form_wrap textarea {
+      width: 100%;
+      border-radius: 12px;
+      border: 1.5px solid #cbd5e1;
+      padding: 14px 18px;
+      font-size: 0.95rem;
+      color: #0f172a;
+      background: #f8fafc;
+      transition: all 0.2s ease;
+      margin-bottom: 16px;
+      outline: none;
+    }
+
+    .contact_form_wrap textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .contact_form_wrap input:focus,
+    .contact_form_wrap textarea:focus {
+      border-color: var(--color-primary);
+      background: #ffffff;
+      box-shadow: 0 0 0 4px rgba(3, 105, 196, 0.12);
+    }
+
+    .map_wrapper {
+      border-radius: 16px;
+      overflow: hidden;
+      height: 100%;
+      min-height: 380px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .map_wrapper iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border: 0;
+      display: block;
+    }
+  </style>
 </head>
-<body class="body-bg-inner">
-<div class="hero_area">
-<!-- header section strats -->
-<header class="header_section">
-<div class="header_top">
-<div class="container-fluid">
-<div class="contact_nav">
-<a href="tel:+359884478967">
-<i aria-hidden="true" class="fa fa-phone"></i>
-<span>
-                 +359 884 / 478 967
-              </span>
-</a>
-</div>
-<div class="contact_nav1">
-<a href="mailto:condor_@abv.bg">
-<i aria-hidden="true" class="fa fa-envelope"></i>
-<span>
-                condor_@abv.bg
-              </span>
-</a>
-</div>
-</div>
-</div>
-<div class="header_bottom">
-<div class="container-fluid">
-<nav class="navbar navbar-expand-lg custom_nav-container">
-<a class="navbar-brand" href="index.html">
-<span>
-                Кондор Рент
-              </span>
-<img alt="Кондор Рент Лого" src="images/logo.png"/></a>
-<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
-<span class=""> </span>
-</button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent">
-<ul class="navbar-nav">
-<li class="nav-item">
-<a class="nav-link" href="index.html">Начало </a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="service.html">Услуги</a>
-</li>
-<li class="active nav-item">
-<a class="nav-link" href="contact.html">Контакти<span class="sr-only">(current)</span></a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="recommendations.html"> Препоръки</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="about.html"> За нас</a>
-</li>
-</ul><div class="nav_actions"><a class="nav-cta" href="tel:+359884478967">Обади се</a></div>
-</div>
-</nav>
-</div>
-</div>
-</header>
-<!-- end header section -->
-</div>
-<!-- contact section -->
-<section class="contact_section layout_padding">
-<div class="container">
-<div class="heading_container">
-<h2>
-          Свържете се с нас
-        </h2>
-</div>
-<div class="row">
-<div class="col-md-6">
-<form action="send.php" method="POST" novalidate="">
-<div>
-<input name="name" placeholder="Име" required="" type="text"/>
-</div>
-<div>
-<input name="phone" placeholder="Телефонен номер" required="" type="tel" inputmode="tel" autocomplete="tel"/>
-</div>
-<div>
-<input name="email" placeholder="Имейл (по желание)" type="email"/>
-</div>
-<div>
-<textarea class="message-box" name="message" placeholder="Съобщение" required=""></textarea>
-</div>
-<div class="d-flex">
-<button type="submit">
-                Изпрати
-              </button>
-</div>
-</form>
-</div>
-<div class="col-md-6 d-flex">
-<div class="map_container">
-<div class="map">
-<iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d23267.69153351331!2d27.90997!3d43.19981000000001!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a453f24871b159%3A0x25ea19530ef1be13!2z0JrQntCd0JTQntCg!5e0!3m2!1sbg!2sbg!4v1721563523669!5m2!1sbg!2sbg" style="border:0;"></iframe>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- end contact section -->
-<!-- info section -->
-<section class="info_section">
-<div class="container">
-<h4>
-        Свържете се с нас
-      </h4>
-<div class="row">
-<div class="col-lg-10 mx-auto">
-<div class="info_items">
-<div class="row">
-<div class="col-md-4">
-<a href="https://maps.app.goo.gl/brm7LCJr96PJoXr49">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-map-marker"></i>
-</div>
-<p>
-                      Адрес
-                    </p>
-</div>
-</a>
-</div>
-<div class="col-md-4">
-<a href="tel:+359884478967">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-phone"></i>
-</div>
-<p>
-                      +359 884 / 478 967
-                    </p>
-</div>
-</a>
-</div>
-<div class="col-md-4">
-<a href="mailto:condor_@abv.bg">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-envelope"></i>
-</div>
-<p>
-                      condor_@abv.bg
-                    </p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- end info_section -->
-<!-- footer section -->
-<footer class="footer_section">
-<div class="container">
-<p>
-        © <span id="displayDateYear"></span> Всички права са запазени
-      </p>
-</div>
-</footer>
-<!-- footer section -->
-<script src="js/jquery-3.4.1.min.js"></script>
-<script src="js/bootstrap.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
-</script>
-<script src="js/custom.js"></script>
 
+<body class="body-bg-inner">
+  <!-- Header -->
+  <header class="header_section">
+    <div class="header_top">
+      <div class="container-fluid">
+        <div class="contact_nav">
+          <a href="tel:+359884478967" title="Директно обаждане">
+            <i aria-hidden="true" class="fa fa-phone"></i>
+            <span>+359 884 478 967</span>
+          </a>
+        </div>
+        <div class="contact_nav1">
+          <a href="mailto:condor_@abv.bg" title="Изпрати имейл">
+            <i aria-hidden="true" class="fa fa-envelope"></i>
+            <span>condor_@abv.bg</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header_bottom">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="index.html">
+            <img alt="Кондор Рент Лого" src="images/logo.png" width="84" height="84"/>
+            <span>Кондор Рент</span>
+          </a>
+          <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Превключване на менюто" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+            <span class="navbar-toggler-icon"><i class="fa fa-bars" style="color:#0f172a;font-size:24px;"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="service.html">Услуги</a>
+              </li>
+              <li class="active nav-item">
+                <a class="nav-link" href="contact.html">Контакти <span class="sr-only">(текуща страница)</span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="recommendations.html">Препоръки</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">За нас</a>
+              </li>
+            </ul>
+            <div class="nav_actions">
+              <a class="nav-cta" href="tel:+359884478967">
+                <i class="fa fa-phone" aria-hidden="true"></i> Обади се
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumbs -->
+    <div class="container">
+      <nav class="site_breadcrumbs" aria-label="Трохи за навигация">
+        <ul class="breadcrumbs_list">
+          <li><a href="index.html">Начало</a> <i class="fa fa-angle-right" aria-hidden="true"></i></li>
+          <li class="current" aria-current="page">Контакти</li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Page Content -->
+    <section class="py-5">
+      <div class="container">
+        
+        <div class="product_title_block text-center mb-5">
+          <h1>Свържете се с Кондор Рент</h1>
+          <p>Имате въпроси за наличност, цени или логистика? Свържете се с нас по телефон, имейл или попълнете формата за запитване.</p>
+        </div>
+
+        <!-- Contact Info Cards -->
+        <div class="contact_cards_row">
+          <div class="contact_info_box">
+            <div class="icon_circle"><i class="fa fa-phone" aria-hidden="true"></i></div>
+            <h4>Телефон</h4>
+            <p><a href="tel:+359884478967">+359 884 478 967</a></p>
+          </div>
+          <div class="contact_info_box">
+            <div class="icon_circle"><i class="fa fa-envelope" aria-hidden="true"></i></div>
+            <h4>Имейл</h4>
+            <p><a href="mailto:condor_@abv.bg">condor_@abv.bg</a></p>
+          </div>
+          <div class="contact_info_box">
+            <div class="icon_circle"><i class="fa fa-map-marker" aria-hidden="true"></i></div>
+            <h4>Адрес</h4>
+            <p>гр. Варна, ул. Цариброд 54</p>
+          </div>
+          <div class="contact_info_box">
+            <div class="icon_circle"><i class="fa fa-clock-o" aria-hidden="true"></i></div>
+            <h4>Работно време</h4>
+            <p>Пон - Пет: 08:00 - 17:00</p>
+          </div>
+        </div>
+
+        <!-- Main Form & Map Card -->
+        <div class="contact_main_card">
+          <div class="row align-items-stretch">
+            
+            <!-- Left: Form -->
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <h2 class="h3 font-weight-bold mb-3" style="color: #0a0f43;">Изпратете ни онлайн запитване</h2>
+              <p class="text-muted mb-4">Попълнете данните си и наш сътрудник ще се свърже с вас в най-кратък срок.</p>
+              
+              <form action="send.php" method="POST" class="contact_form_wrap">
+                <div>
+                  <label for="name" class="sr-only">Вашето име</label>
+                  <input id="name" name="name" placeholder="Вашето име *" required type="text" autocomplete="name"/>
+                </div>
+                <div>
+                  <label for="phone" class="sr-only">Телефонен номер</label>
+                  <input id="phone" name="phone" placeholder="Телефон за връзка *" required type="tel" inputmode="tel" autocomplete="tel"/>
+                </div>
+                <div>
+                  <label for="email" class="sr-only">Имейл адрес</label>
+                  <input id="email" name="email" placeholder="Имейл адрес (по желание)" type="email" autocomplete="email"/>
+                </div>
+                <div>
+                  <label for="message" class="sr-only">Вашето съобщение</label>
+                  <textarea id="message" name="message" placeholder="Опишете от какво оборудване се нуждаете, квадратура и период..." required></textarea>
+                </div>
+                <button type="submit" class="btn_primary_cta w-100 border-0" style="padding: 14px 28px; font-size: 1rem;">
+                  <i class="fa fa-paper-plane mr-2" aria-hidden="true"></i> Изпрати запитване
+                </button>
+              </form>
+            </div>
+
+            <!-- Right: Map -->
+            <div class="col-lg-6">
+              <div class="map_wrapper">
+                <iframe title="Локация на Кондор Рент Варна в Google Maps" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d23267.69153351331!2d27.90997!3d43.19981000000001!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a453f24871b159%3A0x25ea19530ef1be13!2z0JrQntCd0JTQntCg!5e0!3m2!1sbg!2sbg!4v1721563523669!5m2!1sbg!2sbg"></iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="footer_main">
+    <div class="container">
+      <div class="footer_grid">
+        <div class="footer_brand">
+          <h3>КОНДОР РЕНТ</h3>
+          <p>Отдаване под наем на качествено рамково и тръбно скеле, кофраж и строителна техника във Варна. Коректност и бързина при всяка поръчка.</p>
+          <a href="tel:+359884478967" class="btn_primary_cta py-2 px-3" style="font-size: 0.875rem;">
+            <i class="fa fa-phone" aria-hidden="true"></i> +359 884 478 967
+          </a>
+        </div>
+        <div class="footer_col">
+          <h4>Услуги</h4>
+          <ul class="footer_links">
+            <li><a href="scaffolding.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Рамково скеле</a></li>
+            <li><a href="scaffolding1.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Тръбно скеле</a></li>
+            <li><a href="formwork.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Кофраж под наем</a></li>
+            <li><a href="concretemixer.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Бетонобъркачки</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Навигация</h4>
+          <ul class="footer_links">
+            <li><a href="index.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Начало</a></li>
+            <li><a href="about.html"><i class="fa fa-angle-right" aria-hidden="true"></i> За нас</a></li>
+            <li><a href="recommendations.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Препоръки</a></li>
+            <li><a href="contact.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Контакти</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Контакти</h4>
+          <ul class="footer_contact_list">
+            <li><i class="fa fa-map-marker" aria-hidden="true"></i> <span>гр. Варна, ул. Цариброд 54</span></li>
+            <li><i class="fa fa-phone" aria-hidden="true"></i> <span><a href="tel:+359884478967">+359 884 478 967</a></span></li>
+            <li><i class="fa fa-envelope" aria-hidden="true"></i> <span><a href="mailto:condor_@abv.bg">condor_@abv.bg</a></span></li>
+            <li><i class="fa fa-clock-o" aria-hidden="true"></i> <span>Пон - Пет: 08:00 - 17:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom_strip">
+        <p>© <span id="displayDateYear"></span> КОНДОР РЕНТ ЕООД. Всички права са запазени.</p>
+        <p>Контакти и локация на Кондор Рент Варна</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Desktop Floating Quick Call Widget -->
+  <a aria-label="Бързо обаждане до Кондор Рент" class="floating_quick_call" href="tel:+359884478967" title="Обади се сега">
+    <i aria-hidden="true" class="fa fa-phone"></i>
+    <span>+359 884 478 967</span>
+  </a>
+
+  <!-- Mobile CTA Bottom Bar -->
+  <div aria-label="Бързи контакти" class="mobile-cta">
+    <a aria-label="Обади се" class="cta-call" href="tel:+359884478967"><i aria-hidden="true" class="fa fa-phone cta-icon"></i> Обади се</a>
+    <a aria-label="Запитване" class="cta-msg" href="contact.html"><i aria-hidden="true" class="fa fa-envelope cta-icon"></i> Запитване</a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/custom.js?v=20260309"></script>
 </body>
 </html>

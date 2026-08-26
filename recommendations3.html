@@ -1,297 +1,337 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-<!-- Basic -->
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<!-- Mobile Metas -->
-<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
-<link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="images/1036573-200.png" rel="apple-touch-icon"/>
-<meta content="#0d6efd" name="theme-color"/>
-<!-- Site Metas -->
-<meta content="строителна техника под наем, кофраж под наем, скеле под наем, Кондор Рент, Варна" name="keywords"/>
-<meta content="Информация за клиенти и неустойки при наем на кофраж и скеле – Кондор Рент Варна. Условия и такси." name="description"/>
-<link href="https://condor-bg.net/recommendations3.html" rel="canonical"/>
-<meta content="Неустойки и условия при наем на кофраж и скеле | Кондор Рент" property="og:title"/>
-<meta content="Информация за клиенти, сключили договор за наем на кофражна техника и скеле. Неустойки и условия – Кондор Рент Варна." property="og:description"/>
-<meta content="website" property="og:type"/>
-<meta content="https://condor-bg.net/recommendations3.html" property="og:url"/>
-<meta content="https://condor-bg.net/images/1036573-200.png" property="og:image"/>
-<meta content="bg_BG" property="og:locale"/>
-<meta content="Кондор Рент" property="og:site_name"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Кондор Рент ЕООД" name="author"/>
-<title>Неустойки при наем на кофраж и скеле | Кондор Рент Варна</title>
-<!-- slider stylesheet -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" type="text/css"/>
-<!-- bootstrap core css -->
-<link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
-<!-- font awesome style -->
-<link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
-<!-- Custom styles for this template -->
-<link href="css/style.css?v=20260225" rel="stylesheet"/>
-<!-- responsive style -->
-<link href="css/responsive.css?v=20260225" rel="stylesheet"/>
-<style>
-/* =========================
-   RECOMMENDATIONS – modern layout
-   ========================= */
-.reco-wrap{
-  width: min(100% - 32px, 1200px);
-  margin: 28px auto;
-  display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 24px;
-  align-items: start;
-}
+  <!-- Basic -->
+  <meta charset="utf-8"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <!-- Mobile Metas -->
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 
-.reco-content{
-  background: #ffffff;
-  border-radius: 16px;
-  border: 1px solid rgba(10,15,67,.10);
-  box-shadow: 0 14px 40px rgba(0,0,0,.06);
-  padding: 22px 20px;
-}
+  <link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="images/1036573-200.png" rel="apple-touch-icon"/>
+  <meta content="#0369c4" name="theme-color"/>
 
-/* Typography */
-.reco-content h1,
-.reco-content h2,
-.reco-content h3{
-  color: #0a0f43;
-  font-weight: 900;
-  letter-spacing: .2px;
-}
+  <!-- SEO Site Metas -->
+  <title>Условия и неустойки при наем на кофраж и скеле | Кондор Рент Варна</title>
+  <meta name="title" content="Условия и неустойки при наем на кофраж и скеле | Кондор Рент Варна"/>
+  <meta name="description" content="Информация за наематели, сключили договор за наем на строителна техника, кофраж и скеле. Условия, срокове и връщане на депозит от Кондор Рент Варна."/>
+  <meta name="keywords" content="договор за наем скеле, неустойки кофраж, условия за наем, връщане на депозит, Кондор Рент Варна"/>
+  <meta name="author" content="Кондор Рент ЕООД"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <link rel="canonical" href="https://condor-bg.net/recommendations3.html"/>
 
-.reco-content p{
-  font-size: 16px;
-  line-height: 1.7;
-  color: #222;
-  margin: 0 0 14px;
-}
+  <!-- Open Graph -->
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://condor-bg.net/recommendations3.html"/>
+  <meta property="og:title" content="Условия и неустойки при наем на оборудване | Кондор Рент"/>
+  <meta property="og:description" content="Важна информация за наематели относно правилното връщане на наето скеле и кофраж."/>
+  <meta property="og:image" content="https://condor-bg.net/images/1036573-200.png"/>
+  <meta property="og:locale" content="bg_BG"/>
+  <meta property="og:site_name" content="Кондор Рент"/>
 
-.reco-content ul{
-  padding-left: 20px;
-  margin: 0 0 14px;
-}
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Условия и неустойки при наем на оборудване | Кондор Рент"/>
+  <meta name="twitter:description" content="Условия за връщане и депозит при наем на строителна техника във Варна."/>
+  <meta name="twitter:image" content="https://condor-bg.net/images/1036573-200.png"/>
 
-.reco-content li{
-  margin: 6px 0;
-  line-height: 1.6;
-}
-
-@media (max-width: 576px){
-  .reco-wrap{
-    grid-template-columns: 1fr;
-    gap: 14px;
-    width: calc(100% - 24px);
-    margin: 16px auto;
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Начало", "item": "https://condor-bg.net/" },
+      { "@type": "ListItem", "position": 2, "name": "Препоръки", "item": "https://condor-bg.net/recommendations.html" },
+      { "@type": "ListItem", "position": 3, "name": "Условия и неустойки", "item": "https://condor-bg.net/recommendations3.html" }
+    ]
   }
+  </script>
 
-  .reco-content{
-    padding: 18px 16px;
-  }
+  <!-- CSS -->
+  <link href="css/bootstrap.css" rel="stylesheet" type="text/css"/>
+  <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+  <link href="css/style.css?v=20260309" rel="stylesheet"/>
+  <link href="css/responsive.css?v=20260309" rel="stylesheet"/>
 
-  .reco-content h1{
-    font-size: 28px;
-    line-height: 1.15;
-  }
+  <style>
+    .reco-wrap {
+      width: min(100% - 32px, 1200px);
+      margin: 28px auto 48px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
 
-  .reco-content p{
-    font-size: 15px;
-  }
-}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "КОНДОР РЕНТ",
-  "url": "https://condor-bg.net/",
-  "telephone": "+359884478967",
-  "image": "https://condor-bg.net/images/1036573-200.png",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Цариброд 54",
-    "addressLocality": "Варна",
-    "postalCode": "9000",
-    "addressCountry": "BG"
-  },
-  "areaServed": [
-    "Варна",
-    "Варненска област",
-    "Североизточна България"
-  ],
-  "priceRange": "$$"
-}
-</script>
+    .reco-content {
+      background: #ffffff;
+      border-radius: 20px;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.06);
+      padding: 36px 32px;
+    }
+
+    .reco-content h1 {
+      color: #0a0f43;
+      font-weight: 800;
+      font-size: 1.85rem;
+      margin-bottom: 24px;
+      line-height: 1.3;
+    }
+
+    .penalty_category {
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 4px solid var(--color-primary);
+    }
+
+    .penalty_category h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0a0f43;
+      margin-bottom: 12px;
+    }
+
+    .penalty_category ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .penalty_category li {
+      font-size: 0.98rem;
+      color: #334155;
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .deposit_notice_box {
+      background: rgba(3, 105, 196, 0.08);
+      border: 1px solid rgba(3, 105, 196, 0.2);
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 28px;
+      color: #0a0f43;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .reco-wrap {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        width: calc(100% - 24px);
+      }
+      .reco-content {
+        padding: 24px 18px;
+      }
+    }
+  </style>
 </head>
-<body class="reco-page">
-<div class="hero_area">
-<!-- header section strats -->
-<header class="header_section">
-<div class="header_top">
-<div class="container-fluid">
-<div class="contact_nav">
-<a href="tel:+359884478967">
-<i aria-hidden="true" class="fa fa-phone"></i>
-<span>
-                 +359 884 / 478 967
-              </span>
-</a>
-</div>
-<div class="contact_nav1">
-<a href="mailto:condor_@abv.bg">
-<i aria-hidden="true" class="fa fa-envelope"></i>
-<span>
-                condor_@abv.bg
-              </span>
-</a>
-</div>
-</div>
-</div>
-<div class="header_bottom">
-<div class="container-fluid">
-<nav class="navbar navbar-expand-lg custom_nav-container">
-<a class="navbar-brand" href="index.html">
-<span>
-                Кондор Рент
-              </span>
-<img alt="Кондор Рент Лого" src="images/logo.png"/></a>
-<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
-<span class=""> </span>
-</button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent">
-<ul class="navbar-nav">
-<li class="nav-item">
-<a class="nav-link" href="index.html">Начало </a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="service.html">Услуги</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="contact.html">Контакти</a>
-</li>
-<li class="active nav-item">
-<a class="nav-link" href="recommendations.html"> Препоръки<span class="sr-only">(current)</span></a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="about.html"> За нас</a>
-</li>
-</ul><div class="nav_actions"><a class="nav-cta" href="tel:+359884478967">Обади се</a></div>
-</div>
-</nav>
-</div>
-</div>
-</header>
-<!-- end header section -->
-</div>
-<br/>
-<div class="reco-wrap">
-<!-- Sidebar -->
-<div class="reco-nav">
-<div class="nav-links">
-<a href="recommendations.html">Работа с хюнебеци</a>
-<a href="recommendations1.html">Работа с водоустойчив шперплат</a>
-<a href="recommendations2.html">Работа с дървени греди</a>
-<a class="active" href="recommendations3.html">Неустойки</a>
-</div>
-</div>
-<!-- Main Content -->
-<div class="reco-content">
-<h1>Информация за клиенти, сключили договор за наем на кофражна техника и скеле</h1> <br/>
-<b> <h5>Уважаеми клиенти,</h5></b>
-<br/>
-<h5>В качеството си на Ваш коректен партьор дружеството с ограничена отговорност с фирма „ КОНДОР РЕНТ “ ЕООД Ви уведомява за следното:</h5>
-<br/>
-<b><p>1. Отдаваното под наем комплект тръбно скеле;</p></b>
-<ul>
-<i> <li><p>При връщане на отдаден под наем комплект тръбно скеле с липсващи болтове към жабките, наемателят дължи сума в размер на 1.00 лв за всеки липсващ или негоден болт с гайка.</p></li></i>
-<i> <li><p>Изкривена тръба се заплаща 30% от стойността на тръбата посочена в договора.</p></li></i></ul>
-<b> <p>2. Отдавано под наем рамково скеле:</p></b> <ul>
-<i> <li> <p>Деформирани рамки се заплащат 30 % от стойността на тези вещи, както е посочена в договора;</p></li></i>
-<i><li><p>Счупена дървена платформа се заплаща според стойността на платформата посочена в договра;</p></li></i></ul>
-<b> <p>3. Отдавани под наем телескопични подпори:</p></b>
-<ul><i><li><p>Блокирана телескопична подпора се заплаща - 2.00 лв;</p></li></i>
-<i> <li><p>Липсваща кука се заплаща - 1.00 лв;</p></li></i>
-<i><li><p>Липсваща пета се заплаща - 3.00 лв;</p></li></i>
-<i><li><p>Липсваща дръжка се заплаща - 2.00 лв;</p></li></i>
-<i><li><p>Заварка на пета или дръжка се заплаща по 1.00 лв на детайл;</p></li></i></ul>
-<b> <p>4. Отдавани под наем дървени греди 10/10 :</p></b>
-<ul><i><li><p>Счупена или отрязана дървена греда се заплаща според нейната стойност, посочена в договора;</p></li></i></ul>
-<b> <p>5. Отдавани под наем водоустойчив шперплат:</p></b>
-<ul><i><li><p>Счупен или срязан водоустойчив шперплат се заплаща според неговата стойност, посочена в договора;</p></li></i></ul>
-<h5><b>Наемателят трябва да уведоми „ КОНДОР РЕНТ “ ЕООД за деня, в който ще връща наетите от него вещи, в предходния такъв, за да бъде осигурена сума по депозита в склада на фирмата.</b></h5>
-</div>
-</div>
-<br/><br/>
-<!-- info section -->
-<section class="info_section">
-<div class="container">
-<h4>
-      Свържете се с нас
-    </h4>
-<div class="row">
-<div class="col-lg-10 mx-auto">
-<div class="info_items">
-<div class="row">
-<div class="col-md-4">
-<a href="https://maps.app.goo.gl/brm7LCJr96PJoXr49">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-map-marker"></i>
-</div>
-<p>
-                    Адрес
-                  </p>
-</div>
-</a>
-</div>
-<div class="col-md-4">
-<a href="tel:+359884478967">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-phone"></i>
-</div>
-<p>
-                    +359 884 / 478 967
-                  </p>
-</div>
-</a>
-</div>
-<div class="col-md-4">
-<a href="mailto:condor_@abv.bg">
-<div class="item">
-<div class="img-box">
-<i aria-hidden="true" class="fa fa-envelope"></i>
-</div>
-<p>
-                    condor_@abv.bg
-                  </p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- end info_section -->
-<!-- footer section -->
-<footer class="footer_section">
-<div class="container">
-<p>
-      © <span id="displayDateYear"></span> Всички права са запазени
-    </p>
-</div>
-</footer>
-<!-- footer section -->
-<script src="js/jquery-3.4.1.min.js"></script>
-<script src="js/bootstrap.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
-</script>
-<script src="js/custom.js"></script>
 
+<body class="reco-page body-bg-inner">
+  <!-- Header -->
+  <header class="header_section">
+    <div class="header_top">
+      <div class="container-fluid">
+        <div class="contact_nav">
+          <a href="tel:+359884478967" title="Директно обаждане">
+            <i aria-hidden="true" class="fa fa-phone"></i>
+            <span>+359 884 478 967</span>
+          </a>
+        </div>
+        <div class="contact_nav1">
+          <a href="mailto:condor_@abv.bg" title="Изпрати имейл">
+            <i aria-hidden="true" class="fa fa-envelope"></i>
+            <span>condor_@abv.bg</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header_bottom">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="index.html">
+            <img alt="Кондор Рент Лого" src="images/logo.png" width="84" height="84"/>
+            <span>Кондор Рент</span>
+          </a>
+          <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Превключване на менюто" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+            <span class="navbar-toggler-icon"><i class="fa fa-bars" style="color:#0f172a;font-size:24px;"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Начало</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="service.html">Услуги</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Контакти</a>
+              </li>
+              <li class="active nav-item">
+                <a class="nav-link" href="recommendations.html">Препоръки <span class="sr-only">(текуща страница)</span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">За нас</a>
+              </li>
+            </ul>
+            <div class="nav_actions">
+              <a class="nav-cta" href="tel:+359884478967">
+                <i class="fa fa-phone" aria-hidden="true"></i> Обади се
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumbs -->
+    <div class="container">
+      <nav class="site_breadcrumbs" aria-label="Трохи за навигация">
+        <ul class="breadcrumbs_list">
+          <li><a href="index.html">Начало</a> <i class="fa fa-angle-right" aria-hidden="true"></i></li>
+          <li><a href="recommendations.html">Препоръки</a> <i class="fa fa-angle-right" aria-hidden="true"></i></li>
+          <li class="current" aria-current="page">Неустойки и условия</li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Recommendations Layout -->
+    <div class="reco-wrap">
+      <!-- Sidebar -->
+      <aside class="reco-nav" aria-label="Категории препоръки">
+        <div class="nav-links">
+          <a href="recommendations.html"><i class="fa fa-chevron-right mr-2" aria-hidden="true"></i> Работа с хюнебеци</a>
+          <a href="recommendations1.html"><i class="fa fa-chevron-right mr-2" aria-hidden="true"></i> Водоустойчив шперплат</a>
+          <a href="recommendations2.html"><i class="fa fa-chevron-right mr-2" aria-hidden="true"></i> Дървени греди 10/10</a>
+          <a class="active" href="recommendations3.html"><i class="fa fa-chevron-right mr-2" aria-hidden="true"></i> Неустойки и условия</a>
+        </div>
+      </aside>
+
+      <!-- Main Article -->
+      <article class="reco-content">
+        <h1>Информация за клиенти, сключили договор за наем на кофраж и скеле</h1>
+        
+        <p class="lead mb-4" style="color: #334155;">В качеството си на Ваш коректен партньор, <strong>„КОНДОР РЕНТ“ ЕООД</strong> Ви уведомява за следните правила при връщане на наетото оборудване:</p>
+        
+        <div class="penalty_category">
+          <h3>1. Тръбно скеле и жабки</h3>
+          <ul>
+            <li>При връщане на комплект тръбно скеле с липсващи болтове към жабките, наемателят дължи 1.00 лв. за всеки липсващ или негоден болт с гайка.</li>
+            <li>Изкривена тръба се заплаща 30% от стойността на тръбата, посочена в договора.</li>
+          </ul>
+        </div>
+
+        <div class="penalty_category">
+          <h3>2. Рамково скеле</h3>
+          <ul>
+            <li>Деформирани рамки се заплащат 30% от стойността на съответния елемент, посочена в договора.</li>
+            <li>Счупена дървена платформа се заплаща според стойността на платформата по договор.</li>
+          </ul>
+        </div>
+
+        <div class="penalty_category">
+          <h3>3. Телескопични подпори (хюнебеци)</h3>
+          <ul>
+            <li>Блокирана телескопична подпора: 2.00 лв.</li>
+            <li>Липсваща кука / щифт: 1.00 лв.</li>
+            <li>Липсваща пета: 3.00 лв.</li>
+            <li>Липсваща дръжка на муфа: 2.00 лв.</li>
+            <li>Заварка на пета или дръжка: 1.00 лв. на детайл.</li>
+          </ul>
+        </div>
+
+        <div class="penalty_category">
+          <h3>4. Дървени греди 10/10</h3>
+          <ul>
+            <li>Счупена или отрязана дървена греда се заплаща според нейната стойност, посочена в договора.</li>
+          </ul>
+        </div>
+
+        <div class="penalty_category">
+          <h3>5. Водоустойчив шперплат и платна</h3>
+          <ul>
+            <li>Счупен или разрязан водоустойчив шперплат се заплаща според стойността му по договор.</li>
+          </ul>
+        </div>
+
+        <div class="deposit_notice_box">
+          <i class="fa fa-exclamation-circle mr-2 text-primary" aria-hidden="true"></i>
+          <strong>Важно за връщане на депозит:</strong> Наемателят трябва да уведоми „КОНДОР РЕНТ“ ЕООД за деня, в който ще връща наетите от него вещи, в предходния работен ден, за да бъде осигурена сумата по депозита в склада на фирмата.
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="footer_main">
+    <div class="container">
+      <div class="footer_grid">
+        <div class="footer_brand">
+          <h3>КОНДОР РЕНТ</h3>
+          <p>Отдаване под наем на качествено рамково и тръбно скеле, кофраж и строителна техника във Варна. Коректност и бързина при всяка поръчка.</p>
+          <a href="tel:+359884478967" class="btn_primary_cta py-2 px-3" style="font-size: 0.875rem;">
+            <i class="fa fa-phone" aria-hidden="true"></i> +359 884 478 967
+          </a>
+        </div>
+        <div class="footer_col">
+          <h4>Услуги</h4>
+          <ul class="footer_links">
+            <li><a href="scaffolding.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Рамково скеле</a></li>
+            <li><a href="scaffolding1.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Тръбно скеле</a></li>
+            <li><a href="formwork.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Кофраж под наем</a></li>
+            <li><a href="concretemixer.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Бетонобъркачки</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Навигация</h4>
+          <ul class="footer_links">
+            <li><a href="index.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Начало</a></li>
+            <li><a href="about.html"><i class="fa fa-angle-right" aria-hidden="true"></i> За нас</a></li>
+            <li><a href="recommendations.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Препоръки</a></li>
+            <li><a href="contact.html"><i class="fa fa-angle-right" aria-hidden="true"></i> Контакти</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Контакти</h4>
+          <ul class="footer_contact_list">
+            <li><i class="fa fa-map-marker" aria-hidden="true"></i> <span>гр. Варна, ул. Цариброд 54</span></li>
+            <li><i class="fa fa-phone" aria-hidden="true"></i> <span><a href="tel:+359884478967">+359 884 478 967</a></span></li>
+            <li><i class="fa fa-envelope" aria-hidden="true"></i> <span><a href="mailto:condor_@abv.bg">condor_@abv.bg</a></span></li>
+            <li><i class="fa fa-clock-o" aria-hidden="true"></i> <span>Пон - Пет: 08:00 - 17:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom_strip">
+        <p>© <span id="displayDateYear"></span> КОНДОР РЕНТ ЕООД. Всички права са запазени.</p>
+        <p>Условия за наем на строителна техника Варна</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Desktop Floating Quick Call Widget -->
+  <a aria-label="Бързо обаждане до Кондор Рент" class="floating_quick_call" href="tel:+359884478967" title="Обади се сега">
+    <i aria-hidden="true" class="fa fa-phone"></i>
+    <span>+359 884 478 967</span>
+  </a>
+
+  <!-- Mobile CTA Bottom Bar -->
+  <div aria-label="Бързи контакти" class="mobile-cta">
+    <a aria-label="Обади се" class="cta-call" href="tel:+359884478967"><i aria-hidden="true" class="fa fa-phone cta-icon"></i> Обади се</a>
+    <a aria-label="Запитване" class="cta-msg" href="contact.html"><i aria-hidden="true" class="fa fa-envelope cta-icon"></i> Запитване</a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/custom.js?v=20260309"></script>
 </body>
-</html></html>
+</html>

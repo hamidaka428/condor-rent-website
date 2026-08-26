@@ -1717,75 +1717,223 @@ body {
   }
 }
 
-/* Enhanced Equipment/Service Cards */
+/* ==========================================================================
+   ELEGANT MODERN SERVICES CATALOG & EQUIPMENT CARDS
+   ========================================================================== */
 .services_modern_grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-  margin-top: 40px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-top: 10px;
 }
 
+.service_item_card,
 .equipment_modern_card {
   background: #ffffff;
   border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
   overflow: hidden;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
-  transition: all 0.28s ease;
   display: flex;
   flex-direction: column;
-  text-decoration: none;
-  color: var(--color-text);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
   position: relative;
 }
 
+.service_item_card:hover,
 .equipment_modern_card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 22px 48px rgba(3, 105, 196, 0.16);
-  border-color: rgba(3, 105, 196, 0.3);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -10px rgba(3, 105, 196, 0.14);
+  border-color: rgba(3, 105, 196, 0.35);
   text-decoration: none;
-  color: var(--color-text);
 }
 
+.card_media,
+.service_item_img {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+.card_media img,
+.service_item_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+  transition: transform 0.4s ease;
+}
+
+.service_item_card:hover .card_media img,
+.service_item_card:hover .service_item_img img,
+.equipment_modern_card:hover .card_media img {
+  transform: scale(1.04);
+}
+
+.card_badge,
+.service_item_badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(10, 15, 67, 0.85);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card_badge.badge_accent {
+  background: var(--color-accent);
+}
+
+.card_body,
+.service_item_body {
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: #ffffff;
+}
+
+.card_body h2,
+.card_body h3,
+.service_item_body h2,
+.service_item_body h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0a0f43;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.card_body p,
+.service_item_body p {
+  font-size: 0.9375rem;
+  color: #475569;
+  line-height: 1.65;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.card_specs,
+.service_item_specs {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f8fafc;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+}
+
+.card_specs li,
+.service_item_specs li {
+  font-size: 0.875rem;
+  color: #334155;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card_specs li i,
+.service_item_specs li i {
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.card_action_btn,
+.service_item_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 13px 20px;
+  background: #f1f5f9;
+  color: #0a0f43;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.card_action_btn i,
+.service_item_btn i {
+  transition: transform 0.2s ease;
+  color: var(--color-primary);
+}
+
+.card_action_btn:hover,
+.service_item_btn:hover,
+.service_item_card:hover .card_action_btn,
+.service_item_card:hover .service_item_btn,
+.equipment_modern_card:hover .card_action_btn {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+  text-decoration: none;
+}
+
+.card_action_btn:hover i,
+.service_item_btn:hover i,
+.service_item_card:hover .card_action_btn i,
+.service_item_card:hover .service_item_btn i,
+.equipment_modern_card:hover .card_action_btn i {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* Home Equipment Card specifics */
 .equipment_card_img {
   position: relative;
-  height: 220px;
-  background: #f1f5f9;
+  height: 200px;
+  background: #f8fafc;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 24px;
+  padding: 20px;
   overflow: hidden;
 }
 
 .equipment_card_img img {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
+  max-height: 150px;
+  max-width: 150px;
+  object-fit: contain !important;
   transition: transform 0.3s ease;
 }
 
 .equipment_modern_card:hover .equipment_card_img img {
-  transform: scale(1.05);
+  transform: scale(1.06);
 }
 
 .equipment_badge {
   position: absolute;
   top: 14px;
-  right: 14px;
-  background: #10b981;
+  left: 14px;
+  background: #0ea5e9;
   color: #ffffff;
   font-size: 0.75rem;
   font-weight: 700;
-  padding: 4px 10px;
+  padding: 4px 12px;
   border-radius: 999px;
   letter-spacing: 0.02em;
-  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
 }
 
 .equipment_badge.badge_popular {
   background: var(--color-accent);
-  box-shadow: 0 2px 8px rgba(236, 105, 52, 0.35);
 }
 
 .equipment_card_body {
@@ -1793,19 +1941,19 @@ body {
   display: flex;
   flex-direction: column;
   flex: 1;
+  background: #ffffff;
 }
 
 .equipment_card_body h3 {
-  font-size: 1.35rem;
+  font-size: 1.3rem;
   font-weight: 800;
-  color: #0f172a;
+  color: #0a0f43;
   margin-bottom: 10px;
-  font-family: 'Merriweather Sans', sans-serif;
 }
 
 .equipment_card_body p {
   font-size: 0.9375rem;
-  color: var(--color-text-muted);
+  color: #475569;
   line-height: 1.6;
   margin-bottom: 16px;
   flex: 1;
@@ -1813,22 +1961,29 @@ body {
 
 .equipment_specs_list {
   list-style: none;
-  padding: 0;
+  padding: 12px 14px;
   margin: 0 0 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .equipment_specs_list li {
   font-size: 0.875rem;
   color: #334155;
+  font-weight: 500;
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 8px;
 }
 
 .equipment_specs_list li i {
   color: var(--color-primary);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
+  flex-shrink: 0;
 }
 
 .equipment_card_footer {
@@ -1842,66 +1997,71 @@ body {
 .card_btn_link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   color: var(--color-primary);
   font-weight: 700;
   font-size: 0.9375rem;
-  transition: gap 0.2s ease;
+  transition: all 0.2s ease;
 }
 
 .equipment_modern_card:hover .card_btn_link {
   color: var(--color-accent);
-  gap: 10px;
+  transform: translateX(4px);
+}
+
+@media (min-width: 992px) {
+  #services .services_modern_grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (max-width: 991px) {
   .services_modern_grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 640px) {
-  .services_modern_grid {
     grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .card_media,
+  .service_item_img {
+    height: 220px;
   }
 }
 
 /* FAQ Section */
 .faq_section {
-  padding: 90px 0;
-  background: var(--color-surface);
+  padding: 80px 0;
+  background: #ffffff;
 }
 
 .faq_container {
   max-width: 860px;
-  margin: 40px auto 0;
+  margin: 36px auto 0;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
 }
 
 .faq_item_card {
   background: #ffffff;
-  border-radius: 16px;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
   overflow: hidden;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .faq_item_card[open] {
   border-color: rgba(3, 105, 196, 0.35);
-  box-shadow: 0 8px 24px rgba(3, 105, 196, 0.08);
+  box-shadow: 0 6px 20px rgba(3, 105, 196, 0.08);
 }
 
 .faq_summary {
-  padding: 20px 24px;
+  padding: 18px 22px;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  font-size: 1.0625rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: #0f172a;
   list-style: none;
@@ -1914,7 +2074,7 @@ body {
 
 .faq_summary i {
   color: var(--color-primary);
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   transition: transform 0.25s ease;
 }
 
@@ -1924,11 +2084,11 @@ body {
 }
 
 .faq_content {
-  padding: 0 24px 22px;
+  padding: 0 22px 20px;
   color: #475569;
   line-height: 1.7;
-  font-size: 0.9675rem;
-  border-top: 1px solid #f8fafc;
+  font-size: 0.95rem;
+  border-top: 1px solid #f1f5f9;
   padding-top: 14px;
 }
 
@@ -2019,9 +2179,9 @@ body {
 
 /* Enhanced Corporate Footer */
 .footer_main {
-  background: #0b1329;
+  background: #0a0f29;
   color: #cbd5e1;
-  padding: 70px 0 30px;
+  padding: 65px 0 28px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -2029,12 +2189,12 @@ body {
   display: grid;
   grid-template-columns: 2fr 1.2fr 1.2fr 1.6fr;
   gap: 40px;
-  margin-bottom: 50px;
+  margin-bottom: 45px;
 }
 
 .footer_brand h3 {
   color: #ffffff;
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 800;
   margin-bottom: 14px;
   font-family: 'Merriweather Sans', sans-serif;
@@ -2049,9 +2209,9 @@ body {
 
 .footer_col h4 {
   color: #ffffff;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-weight: 700;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   position: relative;
   padding-bottom: 10px;
   font-family: 'Merriweather Sans', sans-serif;
@@ -2062,7 +2222,7 @@ body {
   position: absolute;
   left: 0;
   bottom: 0;
-  width: 32px;
+  width: 28px;
   height: 2px;
   background: var(--color-accent);
   border-radius: 2px;
@@ -2075,7 +2235,7 @@ body {
 }
 
 .footer_links li {
-  margin-bottom: 12px;
+  margin-bottom: 11px;
 }
 
 .footer_links a {
@@ -2103,14 +2263,14 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   font-size: 0.9375rem;
   color: #94a3b8;
 }
 
 .footer_contact_list i {
   color: var(--color-accent);
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   margin-top: 3px;
   flex-shrink: 0;
 }
@@ -2125,15 +2285,42 @@ body {
   color: #ffffff;
 }
 
+/* Footer Bottom Strip with karadzha.dev credit */
 .footer_bottom_strip {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding-top: 25px;
+  padding-top: 24px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
   font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.footer_bottom_strip p {
+  margin: 0;
+}
+
+.footer_developer {
+  color: #cbd5e1;
+  font-weight: 500;
+  text-align: center;
+}
+
+.footer_developer a {
+  color: #38bdf8;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.footer_developer a:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+
+.footer_tagline {
   color: #64748b;
 }
 
@@ -2141,6 +2328,11 @@ body {
   .footer_grid {
     grid-template-columns: 1fr 1fr;
     gap: 32px;
+  }
+  .footer_bottom_strip {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
   }
 }
 
@@ -2150,7 +2342,7 @@ body {
     gap: 28px;
   }
   .footer_main {
-    padding: 50px 0 24px;
+    padding: 48px 0 24px;
   }
 }
 
@@ -2166,7 +2358,7 @@ body {
   background: var(--color-accent);
   color: #ffffff !important;
   font-weight: 700;
-  padding: 14px 22px;
+  padding: 13px 22px;
   border-radius: 999px;
   box-shadow: 0 8px 25px rgba(236, 105, 52, 0.45);
   text-decoration: none;

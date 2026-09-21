@@ -12,7 +12,7 @@
 
   <link href="images/1036573-200.png" rel="icon" sizes="32x32" type="image/png"/>
   <link href="images/1036573-200.png" rel="apple-touch-icon"/>
-  <meta content="#0369c4" name="theme-color"/>
+  <meta content="#1faa57" name="theme-color"/>
 
   <!-- SEO Site Metas -->
   <title>Бетонобъркачка под наем във Варна | Кондор Рент</title>
@@ -113,7 +113,7 @@
       letter-spacing: 0.3px;
       margin: 0 0 12px;
       font-size: 1.15rem;
-      color: #0a0f43;
+      color: var(--color-primary);
       display: flex;
       align-items: center;
       gap: 10px;
@@ -127,7 +127,7 @@
     }
 
     .rent-card .price {
-      color: var(--color-accent);
+      color: var(--color-primary);
       font-weight: 800;
       margin: 0;
       font-size: 1.05rem;
@@ -164,62 +164,47 @@
       max-height: 420px;
       object-fit: contain;
     }
-
-    .cta_box_highlight {
-      background: linear-gradient(135deg, #0369c4 0%, #0a0f43 100%);
-      border-radius: 20px;
-      padding: 36px 30px;
-      color: #ffffff;
-      margin: 40px auto 20px;
-      text-align: center;
-      box-shadow: 0 16px 40px rgba(3, 105, 196, 0.2);
-    }
-
-    .cta_box_highlight h3 {
-      font-size: 1.5rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-
-    .cta_box_highlight p {
-      font-size: 1rem;
-      color: #e2e8f0;
-      max-width: 650px;
-      margin: 0 auto 20px;
-    }
   </style>
 </head>
 
 <body class="body-bg-inner">
   <!-- Header -->
-  <header class="header_section">
+    <header class="header_section">
+    <!-- Top Mini Bar -->
     <div class="header_top">
       <div class="container-fluid">
-        <div class="contact_nav">
-          <a href="tel:+359884478967" title="Директно обаждане">
-            <i aria-hidden="true" class="fa fa-phone"></i>
-            <span>+359 884 478 967</span>
+        <div class="top_bar_left">
+          <span class="top_status_badge"><span class="dot"></span> Складът работи: 08:00 - 17:00</span>
+          <a href="https://maps.google.com/?q=ул.+Цариброд+54+Варна" target="_blank" rel="noopener" class="top_bar_link">
+            <i class="fa fa-map-marker" aria-hidden="true"></i> гр. Варна, ул. Цариброд 54
           </a>
         </div>
-        <div class="contact_nav1">
-          <a href="mailto:condor_@abv.bg" title="Изпрати имейл">
-            <i aria-hidden="true" class="fa fa-envelope"></i>
-            <span>condor_@abv.bg</span>
+        <div class="top_bar_right">
+          <a href="tel:+359884478967" class="top_bar_link">
+            <i class="fa fa-phone" aria-hidden="true"></i> +359 884 478 967
+          </a>
+          <a href="mailto:condor_@abv.bg" class="top_bar_link d-none d-md-inline-flex">
+            <i class="fa fa-envelope" aria-hidden="true"></i> condor_@abv.bg
           </a>
         </div>
       </div>
     </div>
-
+    <!-- Main Navigation Bar -->
     <div class="header_bottom">
       <div class="container-fluid">
         <nav class="navbar navbar-expand-lg custom_nav-container">
           <a class="navbar-brand" href="index.html">
-            <img alt="Кондор Рент Лого" src="images/logo.png" width="84" height="84"/>
-            <span>Кондор Рент</span>
+            <img alt="Кондор Рент Лого" src="images/logo.png" width="72" height="72"/>
+            <div class="brand_text">
+              <span class="brand_name">Кондор Рент</span>
+              <span class="brand_tagline">Строителна техника под наем</span>
+            </div>
           </a>
-          <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Превключване на менюто" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
-            <span class="navbar-toggler-icon"><i class="fa fa-bars" style="color:#0f172a;font-size:24px;"></i></span>
+          
+          <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Превключване на навигацията" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+            <i class="fa fa-bars" style="color:#0a0f43;font-size:24px;"></i>
           </button>
+
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav">
               <li class="nav-item">
@@ -229,18 +214,18 @@
                 <a class="nav-link" href="service.html">Услуги <span class="sr-only">(текуща страница)</span></a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="contact.html">Контакти</a>
-              </li>
-              <li class="nav-item">
                 <a class="nav-link" href="recommendations.html">Препоръки</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="about.html">За нас</a>
               </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Контакти</a>
+              </li>
             </ul>
             <div class="nav_actions">
-              <a class="nav-cta" href="tel:+359884478967">
-                <i class="fa fa-phone" aria-hidden="true"></i> Обади се
+              <a class="nav_cta_btn" href="tel:+359884478967">
+                <i class="fa fa-phone" aria-hidden="true"></i> 0884 478 967
               </a>
             </div>
           </div>
@@ -298,25 +283,12 @@
         <div class="mixer_img_wrap">
           <img src="images/img_0407.jpg" alt="Бетонобъркачка под наем 110 литра – Кондор Рент Варна" width="600" height="420"/>
         </div>
-
-        <!-- Call to Action Box -->
-        <div class="cta_box_highlight">
-          <h3>Трябва ви бетонобъркачка за обекта във Варна?</h3>
-          <p>Свържете се с нас за бърза резервация и получаване още днес директно от нашия склад във Варна.</p>
-          <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="tel:+359884478967" class="btn_primary_cta">
-              <i class="fa fa-phone" aria-hidden="true"></i> Обади се: 0884 478 967
-            </a>
-            <a href="contact.html" class="btn_secondary_cta text-dark">
-              <i class="fa fa-envelope" aria-hidden="true"></i> Изпрати запитване
-            </a>
-          </div>
-        </div>
       </div>
     </section>
   </main>
 
   <!-- Minimal Pale Gray Footer -->
+    <!-- Original Dark Navy Minimal Footer -->
   <footer class="footer_minimal">
     <div class="container">
       <div class="footer_minimal_content">
@@ -334,8 +306,12 @@
 
   <!-- Mobile CTA Bottom Bar -->
   <div aria-label="Бързи контакти" class="mobile-cta">
-    <a aria-label="Обади се" class="cta-call" href="tel:+359884478967"><i aria-hidden="true" class="fa fa-phone cta-icon"></i> Обади се</a>
-    <a aria-label="Запитване" class="cta-msg" href="contact.html"><i aria-hidden="true" class="fa fa-envelope cta-icon"></i> Запитване</a>
+    <a aria-label="Обади се" class="cta-call" href="tel:+359884478967">
+      <i aria-hidden="true" class="fa fa-phone cta-icon"></i> Обади се
+    </a>
+    <a aria-label="Запитване" class="cta-msg" href="contact.html">
+      <i aria-hidden="true" class="fa fa-envelope cta-icon"></i> Запитване
+    </a>
   </div>
 
   <!-- Scripts -->
